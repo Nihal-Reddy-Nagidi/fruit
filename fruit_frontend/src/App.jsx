@@ -2,7 +2,7 @@ import React, { useState, useEffect, useMemo } from 'react';
 import axios from 'axios';
 import './index.css';
 
-const API_BASE = 'http://localhost:8000';
+const API_BASE = 'https://fruit-opui.vercel.app';
 
 const quotes = [
   "Knowledge is knowing a tomato is a fruit; wisdom is not putting it in a fruit salad.",
