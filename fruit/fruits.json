@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "name": "Apple \ud83c\udf4e",
+        "price": 0.75,
+        "available": true
+    },
+    {
+        "id": 2,
+        "name": "Banana \ud83c\udf4c",
+        "price": 0.5,
+        "available": true
+    },
+    {
+        "id": 3,
+        "name": "Kiwi \ud83e\udd5d",
+        "price": 0.8,
+        "available": true
+    },
+    {
+        "id": 4,
+        "name": "Orange \ud83c\udf4a",
+        "price": 0.6,
+        "available": true
+    },
+    {
+        "id": 5,
+        "name": "Mango \ud83e\udd6d",
+        "price": 1.0,
+        "available": true
+    },
+    {
+        "id": 6,
+        "name": "WaterMelon\ud83c\udf49",
+        "price": 2.0,
+        "available": true
+    }
+]
